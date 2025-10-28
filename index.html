@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Yuvan Internet Point</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<div class="wrap">
+  <header class="top"><div class="logo">YI</div><div class="brand"><h1>Yuvan Internet Point & Mobile Hub</h1><div class="tag">Deals | Repairs | Services</div></div></header>
+  <main class="main">
+    <section class="promo card"><h2>Welcome</h2><p class="muted">Book products, request repairs, view daily offers and track service status.</p><div id="offersList" class="small muted">Offers after login.</div></section>
+    <aside class="auth card">
+      <div id="loginBox"><h3>Login</h3><label>Email</label><input id="email" type="email" /><label>Password</label><input id="password" type="password" /><div class="row"><button onclick="doLogin()">Login</button><button class="ghost" onclick="showSignup()">Sign up</button></div><div id="loginError" class="error hidden"></div></div>
+      <div id="signupBox" class="hidden"><h3>Create account</h3><label>Full name</label><input id="su_name" /><label>Email</label><input id="su_email" type="email" /><label>Password</label><input id="su_pass" type="password" /><div style="display:flex;gap:10px;margin-top:12px"><button onclick="doSignup()">Create</button><button class="ghost" onclick="showLogin()">Back</button></div><div id="signupError" class="error hidden"></div></div>
+      <div class="muted small center">Need help? Call +91 7404441442</div>
+    </aside>
+  </main>
+  <footer>© Yuvan Internet Point & Mobile Hub</footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
